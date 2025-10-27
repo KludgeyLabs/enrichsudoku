@@ -1,0 +1,36 @@
+# Compiled executables
+*.exe
+*.out
+Main
+*.o
+
+# Build directories
+cmake-build-*/
+build/
+out/
+
+# IDE specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Visual Studio build artifacts
+x64/
+Debug/
+Release/
+.vs/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# Temporary files
+.fuse_hidden*
+*.swp
+*.swo
+*~
